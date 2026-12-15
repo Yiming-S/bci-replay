@@ -1,0 +1,9 @@
+dataset,selector,own_record_inclusion,own_history_trial_fraction,query_repeat_cells,users,stages,repetitions,history_trials_per_record,history_trials_total,shared_by_both_decoders,interpretation
+SHU_MI,FS2,0.13100000000000006,0.06550000000000003,1000,25,"3,4",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+SHU_MI,Random2,0.051000000000000004,0.025500000000000002,1000,25,"3,4",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+SHU_MI,RandomMatched2,0.13100000000000006,0.06550000000000003,1000,25,"3,4",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+SHU_MI,SimilarityMatched2,0.13100000000000006,0.06550000000000003,1000,25,"3,4",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+Stieger2021,FS2,0.25089285714285714,0.12544642857142857,3360,42,"3,4,5,6",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+Stieger2021,Random2,0.038392857142857145,0.019196428571428573,3360,42,"3,4,5,6",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+Stieger2021,RandomMatched2,0.25089285714285714,0.12544642857142857,3360,42,"3,4,5,6",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
+Stieger2021,SimilarityMatched2,0.25089285714285714,0.12544642857142857,3360,42,"3,4,5,6",20,8,16,True,descriptive frozen-plan allocation; not an added endpoint
